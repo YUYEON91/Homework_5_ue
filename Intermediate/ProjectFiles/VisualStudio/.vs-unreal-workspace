@@ -1,0 +1,19 @@
+{
+  "targets": {
+    "Homework_5_ueEditor": {
+      "targetType": "Editor",
+      "targetPath": "C:\\Users\\Won\\Documents\\Unreal Projects\\Homework_5_ue\\Source\\Homework_5_ueEditor.Target.cs",
+      "projectPath": "C:\\Users\\Won\\Documents\\Unreal Projects\\Homework_5_ue\\Homework_5_ue.uproject",
+      "configurations": [
+        "Development"
+      ],
+      "platforms": [
+        "Win64"
+      ],
+      "architectures": [],
+      "configurationsAndPlatforms": [
+        "Development-Win64"
+      ]
+    }
+  }
+}

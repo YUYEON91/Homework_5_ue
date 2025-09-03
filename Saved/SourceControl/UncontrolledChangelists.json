@@ -1,0 +1,15 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Won/Documents/Unreal Projects/Homework_5_ue/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset",
+				"C:/Users/Won/Documents/Unreal Projects/Homework_5_ue/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/7/UM/9GRDREKBTR8MSKT2N051SI.uasset",
+				"C:/Users/Won/Documents/Unreal Projects/Homework_5_ue/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/C/N8/X9W3HPHP8N9WR7BBVMDWRM.uasset",
+				"C:/Users/Won/Documents/Unreal Projects/Homework_5_ue/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/8/B7/5X79W17ZT29J8NTXET0MYD.uasset"
+			]
+		}
+	]
+}

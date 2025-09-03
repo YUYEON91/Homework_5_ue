@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Homework_5_ue.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Homework_5_ue.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Homework_5_ueEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Homework_5_ue">
+      <UniqueIdentifier>{741B2E57-905B-3C6A-8382-8C8ED6B7B613}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Homework_5_ue\Homework_5_ue.Build.cs">
+      <Filter>Source\Homework_5_ue</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Homework_5_ue\Homework_5_ue.cpp">
+      <Filter>Source\Homework_5_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_5_ue\Homework_5_ue.h">
+      <Filter>Source\Homework_5_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_5_ue\Homework_5_ueCharacter.cpp">
+      <Filter>Source\Homework_5_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_5_ue\Homework_5_ueCharacter.h">
+      <Filter>Source\Homework_5_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_5_ue\Homework_5_ueGameMode.cpp">
+      <Filter>Source\Homework_5_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_5_ue\Homework_5_ueGameMode.h">
+      <Filter>Source\Homework_5_ue</Filter>
+    </ClCompile>
+    <Filter Include="Source\Homework_5_ue\Private">
+      <UniqueIdentifier>{50683479-C5AC-3613-9459-71CBBD866947}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Homework_5_ue\Private\MyActor.cpp">
+      <Filter>Source\Homework_5_ue\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\Homework_5_ue\Public">
+      <UniqueIdentifier>{21A52697-CC78-3C24-B6AA-B853FE66B668}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Homework_5_ue\Public\MyActor.h">
+      <Filter>Source\Homework_5_ue\Public</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
